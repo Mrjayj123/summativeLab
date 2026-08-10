@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { AuthProvider, useAuth } from '../AuthContext.jsx'
+import { AuthProvider, useAuth } from './components/AuthContext.jsx'
 import LoginScreen from './components/LoginScreen.jsx'
 import ForgotPasswordScreen from './components/forgotpassword.jsx'
 import ResetPasswordScreen from './components/resetpassword.jsx'

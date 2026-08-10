@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react'
-import { useAuth } from '../AuthContext.jsx'
+import { useAuth } from './AuthContext.jsx'
 
 export default function SettingsPage({ onBack }) {
   const { user, setTheme } = useAuth()

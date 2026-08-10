@@ -1,5 +1,5 @@
 import React from 'react'
-import { useAuth } from '../../AuthContext.jsx'
+import { useAuth } from './AuthContext.jsx'
 
 export default function ThemeToggle() {
   const { user, setTheme } = useAuth()
