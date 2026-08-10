@@ -18,4 +18,4 @@ For the styles to load correctly (as requested by the reviewer), the files must 
 ├── index.html      # Main structure and UI
 ├── style.css       # Custom Glassmorphism & Mesh Gradient styles
 ├── index.js        # API Fetching & Video Logic
-└── README.md       # Project Documentation
+└── README.md       # Project Documentation# cleancutzz
